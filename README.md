@@ -1,4 +1,12 @@
-# PixelCursor
+<p align="center">
+  <img src="banner.png" alt="PixelCursor Banner" width="100%">
+</p>
+
+<h1 align="center">PixelCursor</h1>
+
+<p align="center">
+  <img src="logo.png" alt="PixelCursor Logo" width="100">
+</p>
 
 **Create your cursor. Your way.**
 
