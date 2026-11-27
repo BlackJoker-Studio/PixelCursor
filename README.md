@@ -14,6 +14,9 @@
 ![Windows](https://img.shields.io/badge/Windows-Supported%20Platform-0078D6)
 ![macOS](https://img.shields.io/badge/macOS-Planned-black)
 ![Linux](https://img.shields.io/badge/Linux-Planned-FCC624)
+![License](https://img.shields.io/badge/License-PSL%201.0-8B5CF6)
+![Source](https://img.shields.io/badge/Source-Closed-red)
+![Edition](https://img.shields.io/badge/Edition-Free%20%26%20Premium-blue)
 
 ## About
 
@@ -65,7 +68,17 @@ No public version is available yet.
 
 ## License
 
-To be announced.
+PixelCursor is proprietary, closed-source software
+licensed under the PixelCursor Software License (PSL) v1.0.
+
+- Free and Premium editions
+- Personal, non-commercial software usage
+- Unauthorized modification and redistribution prohibited
+- Commercial use and sale of independently created cursors permitted
+
+Read the full [PixelCursor Software License v1.0](LICENSE.md).
+
+All rights reserved.
 
 ---
 
