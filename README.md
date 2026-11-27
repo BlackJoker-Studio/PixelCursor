@@ -11,7 +11,7 @@
 **Create your cursor. Your way.**
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
-![Windows](https://img.shields.io/badge/Windows-Supported%20Platform-0078D6)
+![Windows](https://img.shields.io/badge/Windows-Prototype-0078D6)
 ![macOS](https://img.shields.io/badge/macOS-Planned-black)
 ![Linux](https://img.shields.io/badge/Linux-Planned-FCC624)
 ![License](https://img.shields.io/badge/License-PSL%201.0-8B5CF6)
@@ -25,6 +25,14 @@ for creating, editing and customizing mouse cursors.
 
 Designed for creators, developers and anyone who wants
 to personalize their desktop experience.
+
+## Development Preview — v0.1
+
+An internal Windows desktop prototype has been demonstrated. The pixel editor, cursor-set navigation, color controls, hotspot controls and preview area are visible in the current build. Functionality and platform compatibility are still being tested.
+
+**The current UI and design are provisional and will continue to change.** No public build is available yet.
+
+Read the [development update](docs/development/v0.1-preview.md), [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md).
 
 ## Planned Features
 
@@ -43,7 +51,7 @@ to personalize their desktop experience.
 
 | Platform | Package | Status |
 | --- | --- | --- |
-| Windows | .exe | In development |
+| Windows | .exe | Internal prototype; testing pending |
 | macOS | .dmg / .app | Planned |
 | Linux | .AppImage / .deb | Planned |
 
