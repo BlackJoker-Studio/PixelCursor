@@ -1,6 +1,6 @@
 # PixelCursor Roadmap
 
-PixelCursor is in pre-alpha development. This roadmap describes proposed milestones, not released functionality or guaranteed delivery dates.
+PixelCursor has demonstrated an internal v0.1 Windows prototype. Design and implementation remain in development; no public release has been made. This roadmap describes proposed milestones, not released functionality or guaranteed delivery dates.
 
 | Version | Planned scope |
 | --- | --- |
