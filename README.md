@@ -1,0 +1,66 @@
+# PixelCursor
+
+**Create your cursor. Your way.**
+
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Windows](https://img.shields.io/badge/Windows-Supported%20Platform-0078D6)
+![macOS](https://img.shields.io/badge/macOS-Planned-black)
+![Linux](https://img.shields.io/badge/Linux-Planned-FCC624)
+
+## About
+
+PixelCursor is a modern cross-platform desktop application
+for creating, editing and customizing mouse cursors.
+
+Designed for creators, developers and anyone who wants
+to personalize their desktop experience.
+
+## Planned Features
+
+- Advanced pixel editor
+- Custom cursor creation
+- Animated cursors
+- Cursor hotspot configuration
+- Color palettes and transparency
+- Cursor set management
+- Live cursor preview
+- Import and export
+- Modern user interface
+- Cross-platform compatibility
+
+## Platforms
+
+| Platform | Package | Status |
+| --- | --- | --- |
+| Windows | .exe | In development |
+| macOS | .dmg / .app | Planned |
+| Linux | .AppImage / .deb | Planned |
+
+## Development Studios
+
+PixelCursor is a collaborative project between three studios.
+
+| Studio | Responsibility |
+| --- | --- |
+| BlackJoker Studio | Software Development & UI |
+| 16th Studio | Design & Branding |
+| GhostdropX Network | Platform Engineering & Builds |
+
+## Downloads
+
+The first public release is currently in development.
+
+## Project Status
+
+PixelCursor is currently in early development.
+No public version is available yet.
+
+## License
+
+To be announced.
+
+---
+
+Copyright © 2026 PixelCursor.
+
+**BlackJoker Studio × 16th Studio × GhostdropX Network**
